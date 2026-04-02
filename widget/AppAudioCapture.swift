@@ -19,7 +19,7 @@ final class AppAudioCapture: NSObject, ObservableObject, SCStreamOutput {
         
         guard let display = shareable.displays.first else { return }
         guard let app = shareable.applications.first(where: { $0.applicationName == appName }) else {
-            print("Приложение не найдено")
+            print("cant find this app")
             return
         }
         
@@ -157,7 +157,7 @@ final class AppAudioCapture: NSObject, ObservableObject, SCStreamOutput {
                 bands = result
             }
         } catch {
-            print("Ошибка чтения аудио-буфера:", error)
+            print("error", error)
             return nil
         }
 

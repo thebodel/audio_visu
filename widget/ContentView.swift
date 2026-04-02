@@ -29,7 +29,7 @@ struct ContentView: View {
             do {
                 try await audioCapture.startCapturing(appName: "Music")
             } catch {
-                print("Ошибка запуска захвата:", error)
+                print("cant launch capture", error)
             }
         }
         .onDisappear {
